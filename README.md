@@ -1,4 +1,4 @@
-# 🎬 Netflix Content Strategy & Audience Insights
+# 🎬 Netflix Content Analysis
 
 ## 📌 Project Overview
 This project focuses on analyzing Netflix’s content catalog to understand content growth patterns, genre and audience preferences, country-wise production trends, and creator contributions.  
